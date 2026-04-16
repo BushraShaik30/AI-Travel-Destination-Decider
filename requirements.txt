@@ -1,0 +1,24 @@
+numpy==1.26.4
+pandas==2.2.2
+
+# ML / AI
+scikit-learn==1.4.2
+joblib==1.3.2
+
+# NLP (for user input understanding)
+nltk==3.8.1
+
+# API
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# Validation
+pydantic==2.6.4
+
+# HTTP (for APIs like maps, travel data)
+requests==2.31.0
+
+# Environment management
+python-dotenv==1.0.1
+
+ipykernel
